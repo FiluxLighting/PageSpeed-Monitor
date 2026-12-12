@@ -1,18 +1,18 @@
 {
   "https://filux.com/es/::mobile": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Portada (Home)",
     "url": "https://filux.com/es/",
     "strategy": "mobile",
-    "performance_score": 78,
+    "performance_score": 94,
     "opportunities": [
       {
         "id": "unused-css-rules",
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 450,
-        "savings_bytes": 122826,
-        "savings_label": "450ms ahorro · 119 KB ahorro",
+        "savings_bytes": 123197,
+        "savings_label": "450ms ahorro · 120 KB ahorro",
         "display_val": "Est savings of 120 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
@@ -21,9 +21,9 @@
         "title": "Reduce unused JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 556926,
-        "savings_label": "543 KB ahorro",
-        "display_val": "Est savings of 544 KiB",
+        "savings_bytes": 454993,
+        "savings_label": "444 KB ahorro",
+        "display_val": "Est savings of 444 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -35,16 +35,6 @@
         "savings_label": "2 KB ahorro",
         "display_val": "Est savings of 3 KiB",
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
-      },
-      {
-        "id": "bootup-time",
-        "title": "Reduce JavaScript execution time",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "1.3 s",
-        "display_val": "1.3 s",
-        "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this."
       },
       {
         "id": "render-blocking-insight",
@@ -52,117 +42,48 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 460 ms",
-        "display_val": "Est savings of 460 ms",
+        "savings_label": "Est savings of 450 ms",
+        "display_val": "Est savings of 450 ms",
         "description": "Requests are blocking the page’s initial render, which may delay LCP."
-      },
-      {
-        "id": "mainthread-work-breakdown",
-        "title": "Minimize main-thread work",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "2.1 s",
-        "display_val": "2.1 s",
-        "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this."
       },
       {
         "id": "interactive",
         "title": "Time to Interactive",
-        "score": 0.16,
+        "score": 0.15,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "12.0 s",
-        "display_val": "12.0 s",
+        "savings_label": "12.2 s",
+        "display_val": "12.2 s",
         "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
-      },
-      {
-        "id": "max-potential-fid",
-        "title": "Max Potential First Input Delay",
-        "score": 0.41,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "280 ms",
-        "display_val": "280 ms",
-        "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task."
-      },
-      {
-        "id": "total-blocking-time",
-        "title": "Total Blocking Time",
-        "score": 0.46,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "650 ms",
-        "display_val": "650 ms",
-        "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds."
       }
     ]
   },
   "https://filux.com/es/::desktop": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Portada (Home)",
     "url": "https://filux.com/es/",
     "strategy": "desktop",
-    "performance_score": 93,
+    "performance_score": 98,
     "opportunities": [
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "savings_ms": 80,
+        "savings_bytes": 123300,
+        "savings_label": "80ms ahorro · 120 KB ahorro",
+        "display_val": "Est savings of 120 KiB",
+        "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
+      },
       {
         "id": "unused-javascript",
         "title": "Reduce unused JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 429518,
+        "savings_bytes": 429694,
         "savings_label": "419 KB ahorro",
-        "display_val": "Est savings of 419 KiB",
+        "display_val": "Est savings of 420 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
-      },
-      {
-        "id": "unused-css-rules",
-        "title": "Reduce unused CSS",
-        "score": 0.5,
-        "savings_ms": 0,
-        "savings_bytes": 108451,
-        "savings_label": "105 KB ahorro",
-        "display_val": "Est savings of 106 KiB",
-        "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
-      },
-      {
-        "id": "unminified-javascript",
-        "title": "Minify JavaScript",
-        "score": 0.5,
-        "savings_ms": 0,
-        "savings_bytes": 2813,
-        "savings_label": "2 KB ahorro",
-        "display_val": "Est savings of 3 KiB",
-        "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
-      }
-    ]
-  },
-  "https://filux.com/es/campanas-industriales-led-173::mobile": {
-    "timestamp": "2026-12-11T01:04:41Z",
-    "label": "Catálogo - Campanas Industriales",
-    "url": "https://filux.com/es/campanas-industriales-led-173",
-    "strategy": "mobile",
-    "performance_score": 70,
-    "opportunities": [
-      {
-        "id": "unused-javascript",
-        "title": "Reduce unused JavaScript",
-        "score": 0,
-        "savings_ms": 450,
-        "savings_bytes": 677621,
-        "savings_label": "450ms ahorro · 661 KB ahorro",
-        "display_val": "Est savings of 662 KiB",
-        "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
-      },
-      {
-        "id": "unused-css-rules",
-        "title": "Reduce unused CSS",
-        "score": 0,
-        "savings_ms": 450,
-        "savings_bytes": 120003,
-        "savings_label": "450ms ahorro · 117 KB ahorro",
-        "display_val": "Est savings of 117 KiB",
-        "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
         "id": "unminified-javascript",
@@ -175,82 +96,42 @@
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
       },
       {
-        "id": "mainthread-work-breakdown",
-        "title": "Minimize main-thread work",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "2.2 s",
-        "display_val": "2.2 s",
-        "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this."
-      },
-      {
         "id": "render-blocking-insight",
         "title": "Render-blocking requests",
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 670 ms",
-        "display_val": "Est savings of 670 ms",
+        "savings_label": "Est savings of 60 ms",
+        "display_val": "Est savings of 60 ms",
         "description": "Requests are blocking the page’s initial render, which may delay LCP."
-      },
-      {
-        "id": "interactive",
-        "title": "Time to Interactive",
-        "score": 0.07,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "15.4 s",
-        "display_val": "15.4 s",
-        "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
-      },
-      {
-        "id": "largest-contentful-paint",
-        "title": "Largest Contentful Paint",
-        "score": 0.28,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "4.9 s",
-        "display_val": "4.9 s",
-        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
-      },
-      {
-        "id": "speed-index",
-        "title": "Speed Index",
-        "score": 0.3,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "7.2 s",
-        "display_val": "7.2 s",
-        "description": "Speed Index shows how quickly the contents of a page are visibly populated."
       }
     ]
   },
-  "https://filux.com/es/campanas-industriales-led-173::desktop": {
-    "timestamp": "2026-12-11T01:04:41Z",
+  "https://filux.com/es/campanas-industriales-led-173::mobile": {
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Catálogo - Campanas Industriales",
     "url": "https://filux.com/es/campanas-industriales-led-173",
-    "strategy": "desktop",
-    "performance_score": 69,
+    "strategy": "mobile",
+    "performance_score": 94,
     "opportunities": [
       {
         "id": "unused-css-rules",
         "title": "Reduce unused CSS",
         "score": 0,
-        "savings_ms": 80,
-        "savings_bytes": 119957,
-        "savings_label": "80ms ahorro · 117 KB ahorro",
-        "display_val": "Est savings of 117 KiB",
+        "savings_ms": 450,
+        "savings_bytes": 120476,
+        "savings_label": "450ms ahorro · 117 KB ahorro",
+        "display_val": "Est savings of 118 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
         "id": "unused-javascript",
         "title": "Reduce unused JavaScript",
-        "score": 0,
-        "savings_ms": 50,
-        "savings_bytes": 678402,
-        "savings_label": "50ms ahorro · 662 KB ahorro",
-        "display_val": "Est savings of 663 KiB",
+        "score": 0.5,
+        "savings_ms": 0,
+        "savings_bytes": 692828,
+        "savings_label": "676 KB ahorro",
+        "display_val": "Est savings of 677 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -264,52 +145,91 @@
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
       },
       {
-        "id": "mainthread-work-breakdown",
-        "title": "Minimize main-thread work",
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "2.2 s",
-        "display_val": "2.2 s",
-        "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this."
+        "savings_label": "Est savings of 550 ms",
+        "display_val": "Est savings of 550 ms",
+        "description": "Requests are blocking the page’s initial render, which may delay LCP."
       },
       {
-        "id": "bootup-time",
-        "title": "Reduce JavaScript execution time",
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "score": 0.08,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "15.0 s",
+        "display_val": "15.0 s",
+        "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
+      }
+    ]
+  },
+  "https://filux.com/es/campanas-industriales-led-173::desktop": {
+    "timestamp": "2026-12-12T01:08:59Z",
+    "label": "Catálogo - Campanas Industriales",
+    "url": "https://filux.com/es/campanas-industriales-led-173",
+    "strategy": "desktop",
+    "performance_score": 90,
+    "opportunities": [
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "score": 0,
+        "savings_ms": 80,
+        "savings_bytes": 120520,
+        "savings_label": "80ms ahorro · 117 KB ahorro",
+        "display_val": "Est savings of 118 KiB",
+        "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "score": 0,
+        "savings_ms": 40,
+        "savings_bytes": 812730,
+        "savings_label": "40ms ahorro · 793 KB ahorro",
+        "display_val": "Est savings of 794 KiB",
+        "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
+      },
+      {
+        "id": "unminified-javascript",
+        "title": "Minify JavaScript",
+        "score": 0.5,
+        "savings_ms": 0,
+        "savings_bytes": 2812,
+        "savings_label": "2 KB ahorro",
+        "display_val": "Est savings of 3 KiB",
+        "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "1.3 s",
-        "display_val": "1.3 s",
-        "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this."
-      },
-      {
-        "id": "total-blocking-time",
-        "title": "Total Blocking Time",
-        "score": 0.38,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "430 ms",
-        "display_val": "430 ms",
-        "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds."
+        "savings_label": "Est savings of 100 ms",
+        "display_val": "Est savings of 100 ms",
+        "description": "Requests are blocking the page’s initial render, which may delay LCP."
       }
     ]
   },
   "https://filux.com/es/focos-proyectores-led-174::mobile": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Catálogo - Focos Proyectores",
     "url": "https://filux.com/es/focos-proyectores-led-174",
     "strategy": "mobile",
-    "performance_score": 73,
+    "performance_score": 68,
     "opportunities": [
       {
         "id": "unused-css-rules",
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 450,
-        "savings_bytes": 120085,
+        "savings_bytes": 120554,
         "savings_label": "450ms ahorro · 117 KB ahorro",
-        "display_val": "Est savings of 117 KiB",
+        "display_val": "Est savings of 118 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
@@ -317,9 +237,9 @@
         "title": "Reduce unused JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 678027,
-        "savings_label": "662 KB ahorro",
-        "display_val": "Est savings of 662 KiB",
+        "savings_bytes": 693426,
+        "savings_label": "677 KB ahorro",
+        "display_val": "Est savings of 677 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -348,9 +268,19 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 560 ms",
-        "display_val": "Est savings of 560 ms",
+        "savings_label": "Est savings of 570 ms",
+        "display_val": "Est savings of 570 ms",
         "description": "Requests are blocking the page’s initial render, which may delay LCP."
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "score": 0.03,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "7.6 s",
+        "display_val": "7.6 s",
+        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
       },
       {
         "id": "interactive",
@@ -358,47 +288,37 @@
         "score": 0.07,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "15.4 s",
-        "display_val": "15.4 s",
+        "savings_label": "15.3 s",
+        "display_val": "15.3 s",
         "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
-      },
-      {
-        "id": "largest-contentful-paint",
-        "title": "Largest Contentful Paint",
-        "score": 0.19,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "5.5 s",
-        "display_val": "5.5 s",
-        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
       }
     ]
   },
   "https://filux.com/es/focos-proyectores-led-174::desktop": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Catálogo - Focos Proyectores",
     "url": "https://filux.com/es/focos-proyectores-led-174",
     "strategy": "desktop",
-    "performance_score": 79,
+    "performance_score": 84,
     "opportunities": [
       {
         "id": "unused-css-rules",
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 80,
-        "savings_bytes": 134316,
-        "savings_label": "80ms ahorro · 131 KB ahorro",
-        "display_val": "Est savings of 131 KiB",
+        "savings_bytes": 120593,
+        "savings_label": "80ms ahorro · 117 KB ahorro",
+        "display_val": "Est savings of 118 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
         "id": "unused-javascript",
         "title": "Reduce unused JavaScript",
         "score": 0.5,
-        "savings_ms": 20,
-        "savings_bytes": 639375,
-        "savings_label": "20ms ahorro · 624 KB ahorro",
-        "display_val": "Est savings of 624 KiB",
+        "savings_ms": 10,
+        "savings_bytes": 492187,
+        "savings_label": "10ms ahorro · 480 KB ahorro",
+        "display_val": "Est savings of 481 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -410,21 +330,31 @@
         "savings_label": "2 KB ahorro",
         "display_val": "Est savings of 3 KiB",
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "Est savings of 110 ms",
+        "display_val": "Est savings of 110 ms",
+        "description": "Requests are blocking the page’s initial render, which may delay LCP."
       }
     ]
   },
   "https://filux.com/es/tiras-led-outlet/-regulador-monocolor-con-mando-a-distancia-1732.html::mobile": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Ficha Producto - Regulador Tiras LED",
     "url": "https://filux.com/es/tiras-led-outlet/-regulador-monocolor-con-mando-a-distancia-1732.html",
     "strategy": "mobile",
-    "performance_score": 68,
+    "performance_score": 55,
     "opportunities": [
       {
         "id": "redirects",
         "title": "Avoid multiple page redirects",
         "score": 0,
-        "savings_ms": 753.6984791596567,
+        "savings_ms": 753.6982441714599,
         "savings_bytes": 0,
         "savings_label": "753ms ahorro",
         "display_val": "Est savings of 750 ms",
@@ -435,9 +365,9 @@
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 300,
-        "savings_bytes": 108837,
+        "savings_bytes": 109310,
         "savings_label": "300ms ahorro · 106 KB ahorro",
-        "display_val": "Est savings of 106 KiB",
+        "display_val": "Est savings of 107 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
@@ -445,9 +375,9 @@
         "title": "Reduce unused JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 607993,
-        "savings_label": "593 KB ahorro",
-        "display_val": "Est savings of 594 KiB",
+        "savings_bytes": 622570,
+        "savings_label": "607 KB ahorro",
+        "display_val": "Est savings of 608 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -455,20 +385,10 @@
         "title": "Minify JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 2813,
+        "savings_bytes": 2812,
         "savings_label": "2 KB ahorro",
         "display_val": "Est savings of 3 KiB",
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
-      },
-      {
-        "id": "mainthread-work-breakdown",
-        "title": "Minimize main-thread work",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "2.6 s",
-        "display_val": "2.6 s",
-        "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this."
       },
       {
         "id": "bootup-time",
@@ -476,9 +396,19 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "1.4 s",
-        "display_val": "1.4 s",
+        "savings_label": "1.5 s",
+        "display_val": "1.5 s",
         "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this."
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "title": "Minimize main-thread work",
+        "score": 0,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "2.4 s",
+        "display_val": "2.4 s",
+        "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this."
       },
       {
         "id": "document-latency-insight",
@@ -486,8 +416,8 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 380 ms",
-        "display_val": "Est savings of 380 ms",
+        "savings_label": "Est savings of 360 ms",
+        "display_val": "Est savings of 360 ms",
         "description": "Your first network request is the most important."
       },
       {
@@ -501,39 +431,49 @@
         "description": "Requests are blocking the page’s initial render, which may delay LCP."
       },
       {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "score": 0.07,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "6.8 s",
+        "display_val": "6.8 s",
+        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
+      },
+      {
         "id": "interactive",
         "title": "Time to Interactive",
         "score": 0.08,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "14.6 s",
-        "display_val": "14.6 s",
+        "savings_label": "14.7 s",
+        "display_val": "14.7 s",
         "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
-      },
-      {
-        "id": "speed-index",
-        "title": "Speed Index",
-        "score": 0.26,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "7.5 s",
-        "display_val": "7.5 s",
-        "description": "Speed Index shows how quickly the contents of a page are visibly populated."
       },
       {
         "id": "max-potential-fid",
         "title": "Max Potential First Input Delay",
-        "score": 0.43,
+        "score": 0.41,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "270 ms",
-        "display_val": "270 ms",
+        "savings_label": "280 ms",
+        "display_val": "280 ms",
         "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task."
+      },
+      {
+        "id": "total-blocking-time",
+        "title": "Total Blocking Time",
+        "score": 0.45,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "660 ms",
+        "display_val": "660 ms",
+        "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds."
       }
     ]
   },
   "https://filux.com/es/tiras-led-outlet/-regulador-monocolor-con-mando-a-distancia-1732.html::desktop": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Ficha Producto - Regulador Tiras LED",
     "url": "https://filux.com/es/tiras-led-outlet/-regulador-monocolor-con-mando-a-distancia-1732.html",
     "strategy": "desktop",
@@ -543,7 +483,7 @@
         "id": "redirects",
         "title": "Avoid multiple page redirects",
         "score": 0,
-        "savings_ms": 203.6984790869529,
+        "savings_ms": 203.69824417271585,
         "savings_bytes": 0,
         "savings_label": "203ms ahorro",
         "display_val": "Est savings of 200 ms",
@@ -554,9 +494,9 @@
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 80,
-        "savings_bytes": 123401,
-        "savings_label": "80ms ahorro · 120 KB ahorro",
-        "display_val": "Est savings of 121 KiB",
+        "savings_bytes": 109683,
+        "savings_label": "80ms ahorro · 107 KB ahorro",
+        "display_val": "Est savings of 107 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
@@ -564,9 +504,9 @@
         "title": "Reduce unused JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 611119,
-        "savings_label": "596 KB ahorro",
-        "display_val": "Est savings of 597 KiB",
+        "savings_bytes": 622230,
+        "savings_label": "607 KB ahorro",
+        "display_val": "Est savings of 608 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -585,27 +525,27 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 350 ms",
-        "display_val": "Est savings of 350 ms",
+        "savings_label": "Est savings of 370 ms",
+        "display_val": "Est savings of 370 ms",
         "description": "Your first network request is the most important."
       }
     ]
   },
   "https://filux.com/es/mas-vendidos::mobile": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Sección - Más Vendidos",
     "url": "https://filux.com/es/mas-vendidos",
     "strategy": "mobile",
-    "performance_score": 74,
+    "performance_score": 72,
     "opportunities": [
       {
         "id": "unused-css-rules",
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 450,
-        "savings_bytes": 110825,
-        "savings_label": "450ms ahorro · 108 KB ahorro",
-        "display_val": "Est savings of 108 KiB",
+        "savings_bytes": 125580,
+        "savings_label": "450ms ahorro · 122 KB ahorro",
+        "display_val": "Est savings of 123 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
@@ -613,9 +553,9 @@
         "title": "Reduce unused JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 440884,
-        "savings_label": "430 KB ahorro",
-        "display_val": "Est savings of 431 KiB",
+        "savings_bytes": 630750,
+        "savings_label": "615 KB ahorro",
+        "display_val": "Est savings of 616 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -634,47 +574,47 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 570 ms",
-        "display_val": "Est savings of 570 ms",
+        "savings_label": "Est savings of 550 ms",
+        "display_val": "Est savings of 550 ms",
         "description": "Requests are blocking the page’s initial render, which may delay LCP."
       },
       {
         "id": "largest-contentful-paint",
         "title": "Largest Contentful Paint",
-        "score": 0.1,
+        "score": 0.09,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "6.3 s",
-        "display_val": "6.3 s",
+        "savings_label": "6.5 s",
+        "display_val": "6.5 s",
         "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
       },
       {
         "id": "interactive",
         "title": "Time to Interactive",
-        "score": 0.15,
+        "score": 0.16,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "12.2 s",
-        "display_val": "12.2 s",
+        "savings_label": "12.0 s",
+        "display_val": "12.0 s",
         "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
       }
     ]
   },
   "https://filux.com/es/mas-vendidos::desktop": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Sección - Más Vendidos",
     "url": "https://filux.com/es/mas-vendidos",
     "strategy": "desktop",
-    "performance_score": 82,
+    "performance_score": 89,
     "opportunities": [
       {
         "id": "unused-javascript",
         "title": "Reduce unused JavaScript",
         "score": 0,
         "savings_ms": 40,
-        "savings_bytes": 618570,
-        "savings_label": "40ms ahorro · 604 KB ahorro",
-        "display_val": "Est savings of 604 KiB",
+        "savings_bytes": 627015,
+        "savings_label": "40ms ahorro · 612 KB ahorro",
+        "display_val": "Est savings of 612 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -682,8 +622,8 @@
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 40,
-        "savings_bytes": 124744,
-        "savings_label": "40ms ahorro · 121 KB ahorro",
+        "savings_bytes": 125307,
+        "savings_label": "40ms ahorro · 122 KB ahorro",
         "display_val": "Est savings of 122 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
@@ -700,71 +640,41 @@
     ]
   },
   "https://filux.com/es/contactenos::mobile": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Contacto",
     "url": "https://filux.com/es/contactenos",
     "strategy": "mobile",
-    "performance_score": 55,
+    "performance_score": 64,
     "opportunities": [
       {
         "id": "unused-javascript",
         "title": "Reduce unused JavaScript",
         "score": 0,
-        "savings_ms": 4050,
-        "savings_bytes": 976978,
-        "savings_label": "4.05s ahorro · 954 KB ahorro",
-        "display_val": "Est savings of 954 KiB",
+        "savings_ms": 4150,
+        "savings_bytes": 838728,
+        "savings_label": "4.15s ahorro · 819 KB ahorro",
+        "display_val": "Est savings of 819 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
         "id": "unused-css-rules",
         "title": "Reduce unused CSS",
         "score": 0,
-        "savings_ms": 450,
-        "savings_bytes": 141124,
-        "savings_label": "450ms ahorro · 137 KB ahorro",
+        "savings_ms": 750,
+        "savings_bytes": 141593,
+        "savings_label": "750ms ahorro · 138 KB ahorro",
         "display_val": "Est savings of 138 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
       {
         "id": "unminified-javascript",
         "title": "Minify JavaScript",
-        "score": 0.5,
-        "savings_ms": 20,
-        "savings_bytes": 18669,
-        "savings_label": "20ms ahorro · 18 KB ahorro",
+        "score": 0,
+        "savings_ms": 150,
+        "savings_bytes": 18673,
+        "savings_label": "150ms ahorro · 18 KB ahorro",
         "display_val": "Est savings of 18 KiB",
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
-      },
-      {
-        "id": "cache-insight",
-        "title": "Use efficient cache lifetimes",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "Est savings of 218 KiB",
-        "display_val": "Est savings of 218 KiB",
-        "description": "A long cache lifetime can speed up repeat visits to your page."
-      },
-      {
-        "id": "render-blocking-insight",
-        "title": "Render-blocking requests",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "Est savings of 570 ms",
-        "display_val": "Est savings of 570 ms",
-        "description": "Requests are blocking the page’s initial render, which may delay LCP."
-      },
-      {
-        "id": "largest-contentful-paint",
-        "title": "Largest Contentful Paint",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "14.7 s",
-        "display_val": "14.7 s",
-        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
       },
       {
         "id": "legacy-javascript-insight",
@@ -777,52 +687,72 @@
         "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren’t necessary for modern browsers. Consider modifying your JavaScript build process to not transpile"
       },
       {
-        "id": "interactive",
-        "title": "Time to Interactive",
-        "score": 0.07,
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "15.1 s",
-        "display_val": "15.1 s",
+        "savings_label": "Est savings of 570 ms",
+        "display_val": "Est savings of 570 ms",
+        "description": "Requests are blocking the page’s initial render, which may delay LCP."
+      },
+      {
+        "id": "cache-insight",
+        "title": "Use efficient cache lifetimes",
+        "score": 0,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "Est savings of 219 KiB",
+        "display_val": "Est savings of 219 KiB",
+        "description": "A long cache lifetime can speed up repeat visits to your page."
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "score": 0,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "14.1 s",
+        "display_val": "14.1 s",
+        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "score": 0.08,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "14.6 s",
+        "display_val": "14.6 s",
         "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive."
       },
       {
         "id": "speed-index",
         "title": "Speed Index",
-        "score": 0.43,
+        "score": 0.45,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "6.2 s",
-        "display_val": "6.2 s",
+        "savings_label": "6.1 s",
+        "display_val": "6.1 s",
         "description": "Speed Index shows how quickly the contents of a page are visibly populated."
-      },
-      {
-        "id": "max-potential-fid",
-        "title": "Max Potential First Input Delay",
-        "score": 0.48,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "260 ms",
-        "display_val": "260 ms",
-        "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task."
       }
     ]
   },
   "https://filux.com/es/contactenos::desktop": {
-    "timestamp": "2026-12-11T01:04:41Z",
+    "timestamp": "2026-12-12T01:08:59Z",
     "label": "Contacto",
     "url": "https://filux.com/es/contactenos",
     "strategy": "desktop",
-    "performance_score": 63,
+    "performance_score": 54,
     "opportunities": [
       {
         "id": "unused-javascript",
         "title": "Reduce unused JavaScript",
         "score": 0,
         "savings_ms": 480,
-        "savings_bytes": 1025406,
-        "savings_label": "480ms ahorro · 1001 KB ahorro",
-        "display_val": "Est savings of 1,001 KiB",
+        "savings_bytes": 1038904,
+        "savings_label": "480ms ahorro · 1014 KB ahorro",
+        "display_val": "Est savings of 1,015 KiB",
         "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity."
       },
       {
@@ -830,8 +760,8 @@
         "title": "Reduce unused CSS",
         "score": 0,
         "savings_ms": 80,
-        "savings_bytes": 126668,
-        "savings_label": "80ms ahorro · 123 KB ahorro",
+        "savings_bytes": 127232,
+        "savings_label": "80ms ahorro · 124 KB ahorro",
         "display_val": "Est savings of 124 KiB",
         "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity."
       },
@@ -840,10 +770,20 @@
         "title": "Minify JavaScript",
         "score": 0.5,
         "savings_ms": 0,
-        "savings_bytes": 18672,
+        "savings_bytes": 18671,
         "savings_label": "18 KB ahorro",
         "display_val": "Est savings of 18 KiB",
         "description": "Minifying JavaScript files can reduce payload sizes and script parse time."
+      },
+      {
+        "id": "bootup-time",
+        "title": "Reduce JavaScript execution time",
+        "score": 0,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "1.8 s",
+        "display_val": "1.8 s",
+        "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this."
       },
       {
         "id": "legacy-javascript-insight",
@@ -861,8 +801,8 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "2.0 s",
-        "display_val": "2.0 s",
+        "savings_label": "2.7 s",
+        "display_val": "2.7 s",
         "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this."
       },
       {
@@ -871,39 +811,39 @@
         "score": 0,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "Est savings of 218 KiB",
-        "display_val": "Est savings of 218 KiB",
+        "savings_label": "Est savings of 219 KiB",
+        "display_val": "Est savings of 219 KiB",
         "description": "A long cache lifetime can speed up repeat visits to your page."
-      },
-      {
-        "id": "render-blocking-insight",
-        "title": "Render-blocking requests",
-        "score": 0,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "Est savings of 90 ms",
-        "display_val": "Est savings of 90 ms",
-        "description": "Requests are blocking the page’s initial render, which may delay LCP."
-      },
-      {
-        "id": "largest-contentful-paint",
-        "title": "Largest Contentful Paint",
-        "score": 0.34,
-        "savings_ms": 0,
-        "savings_bytes": 0,
-        "savings_label": "3.0 s",
-        "display_val": "3.0 s",
-        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
       },
       {
         "id": "total-blocking-time",
         "title": "Total Blocking Time",
-        "score": 0.41,
+        "score": 0.12,
         "savings_ms": 0,
         "savings_bytes": 0,
-        "savings_label": "400 ms",
-        "display_val": "400 ms",
+        "savings_label": "750 ms",
+        "display_val": "750 ms",
         "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds."
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "score": 0.3,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "3.2 s",
+        "display_val": "3.2 s",
+        "description": "Largest Contentful Paint marks the time at which the largest text or image is painted."
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "score": 0.47,
+        "savings_ms": 0,
+        "savings_bytes": 0,
+        "savings_label": "260 ms",
+        "display_val": "260 ms",
+        "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task."
       }
     ]
   }
